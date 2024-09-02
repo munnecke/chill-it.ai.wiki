@@ -1,3 +1,6 @@
 Welcome to the chill-it.ai wiki!
 
-this is my development wiki to discuss the prototyping and development of the [chill-it.ai](http://chill-it.ai) web site.
+This is a development wiki to discuss the prototyping and development of the [chill-it.ai](http://chill-it.ai) web site. The idea is to use AI/LLM technology to analyze and rephrase toxic language and images on the web as the user is browsing, and providing simple tools for filtering, blocking, analyzing, or rephrasing the text. It would also introduce new levels of AI-based communications for an individual's personal (or their AI agent's) use, as well as [Chill speech communities] that would be connected by their Chill-based links of [civil discourse]. 
+
+The underlying approach is to develop an [AI-based generative language] called [Chill] that would enhance a spoken language's [Syntax, Semantics, and Pragmatics] to include [generative capabilities] of AI to introduce a richer, more civil communications environment.  In the same way that their browser might open a French page and ask to translate the page into English, clients would be able to open a page (say, Twitter), and translate the pages into [Chill English].  Then, according to their (or their parent/guardians) settings, the pages or videos may be blocked, flagged, or rephrased, much in the way that an ad-blocker blocks offensive ads.  If the client stumbles on dialog boxes that contain [toxic language] or signs of misinformation, the client may ask Chill to rephrase the content into civil discourse.
+
